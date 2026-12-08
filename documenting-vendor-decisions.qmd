@@ -1,13 +1,23 @@
 # Documenting Vendor Decisions {#sec-documenting-vendor-decisions}
 
+::: {.callout-note title="Lesson from this process"}
+The Zendesk negotiation involved multiple quote revisions, verbal clarifications, and approvals scattered across threads. Formalizing a documentation process will prevent key terms (pricing, termination clauses, seat counts) from being lost or forgotten across future vendor relationships.
+:::
+
+## Process and Ownership {#sec-process-and-ownership}
+
+- **Designate a decision owner** for each new vendor engagement — one person responsible for capturing key terms, approvals, and changes as they happen, rather than reconstructing them after the fact.
+- **Centralize documentation** in a single doc per vendor, covering: pricing iterations, contract terms (especially termination/refund clauses), seat/license changes, and who approved each change.
+- **Log decisions** at the time they're made, not retroactively — a short note with date, decision, and rationale is enough to prevent ambiguity later.
+
 ## Review Cadence {#sec-review-cadence}
 
-- Set a recurring reminder tied to natural contract milestones (e.g., pilot-to-annual transitions, renewal dates, trial expirations) rather than an arbitrary calendar cadence.
-- Review checkpoints should answer:
+- **Set a recurring reminder** tied to natural contract milestones (e.g., pilot-to-annual transitions, renewal dates, trial expirations) rather than an arbitrary calendar cadence.
+- **Review checkpoints should answer:**
     - Is the current plan/seat count still right-sized for actual usage?
     - Are there contract terms (discounts, clauses, add-ons) that need renegotiation before renewal?
     - Has ownership of any administrative responsibilities (e.g., billing) changed hands?
-- Assign the reminder to the decision owner, not just the budget approver, so technical and financial context stay connected.
+- **Assign the reminder to the decision owner,** not just the budget approver, so technical and financial context stay connected.
 
 ## Suggested Checklist for New Vendor Engagements {#sec-suggested-checklist-for-vendor-engagements}
 
